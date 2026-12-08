@@ -1,6 +1,6 @@
 {
   "name": "音源猎手",
-  "version": "1.4.28",
+  "version": "1.4.29",
   "description": "洛雪音源搜索、去重、可用性测试，可批量灌入洛雪音源插件、知音插件，同时支持一键撤回已灌入音源。重名、同音源自动去重。自部署版 https://github.com/zlyon/lx-hub",
   "author": "zlyon",
   "homepage": "https://github.com/zlyon/lx-hunter",
@@ -14,7 +14,7 @@
     "jsenv"
   ],
   "updateUrl": "https://raw.githubusercontent.com/zlyon/lx-hunter/main/plugin.json",
-  "download_url": "https://github.com/zlyon/lx-hunter/releases/download/v1.4.28/lx-hunter-v1.4.28.jsplugin.zip",
-  "entryHash": "2cee1cbd7eb8a3b0a86b8b591765b87166818913490fff7b4fbd27c8a69dfc84",
-  "zipHash": "aa0f0f95952174562a7cae7b10b212cb75c6856b15dfd150a0e4240fe93a4f62"
+  "download_url": "https://github.com/zlyon/lx-hunter/releases/download/v1.4.29/lx-hunter-v1.4.29.jsplugin.zip",
+  "entryHash": "36ff571ca028c8aef875cca82503717dc0ccce9bbe813fa72a604a9be5402b0c",
+  "zipHash": "3ffeada484780af5d8ce79e117789904df88bfd66427d10e65d0135db0d6f1ba"
 }
